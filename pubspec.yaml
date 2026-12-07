@@ -1,0 +1,19 @@
+name: cim_enerji_robot
+description: CIM ENERJI Aslan Robot Saha Kontrol Uygulamasi
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^3.0.1
+  audioplayers: ^6.1.0
+  image_picker: ^1.1.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/aslan.jpg
